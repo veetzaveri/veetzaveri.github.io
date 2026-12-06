@@ -38,3 +38,87 @@ img{display:block;max-width:100%;height:auto}.container{width:min(calc(100% - 72
 #icp .feature-visual .icp-waveform-stack { background:#fff; padding:8px; margin:10px; border-radius:6px; display:grid; gap:8px; }
 #icp .feature-visual .icp-waveform-stack img { display:block; width:100%; height:auto; min-height:0; max-height:none; padding:0; background:#fff; object-fit:contain; }
 #icp .project-frame::before, #icp .project-frame::after { display:none; }
+
+
+/* Technical Skills — isolated to this section; existing site styles are unchanged. */
+#technical-skills .skills-grid {
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:18px;
+  margin-top:24px;
+  align-items:stretch;
+}
+#technical-skills .skills-card {
+  min-width:0;
+  padding:22px 24px;
+  background:rgba(255,255,255,.035);
+  border:1px solid rgba(255,255,255,.09);
+  border-radius:16px;
+  box-shadow:var(--shadow);
+}
+#technical-skills .skills-card h3 {
+  margin:0 0 14px;
+  padding-bottom:12px;
+  border-bottom:1px solid rgba(86,198,184,.18);
+  font-size:1.08rem;
+  font-weight:700;
+  line-height:1.4;
+  color:var(--accent);
+}
+#technical-skills .skills-list {
+  margin:0;
+  padding:0;
+  list-style:none;
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  column-gap:16px;
+  row-gap:13px;
+}
+#technical-skills .skill-item {
+  display:flex;
+  align-items:center;
+  gap:11px;
+  min-width:0;
+  min-height:36px;
+  font-size:.94rem;
+  font-weight:500;
+  color:var(--text);
+  line-height:1.35;
+}
+#technical-skills .skill-item > span:last-child {overflow-wrap:anywhere}
+#technical-skills .skill-logo {
+  display:grid;
+  place-items:center;
+  flex:0 0 36px;
+  width:36px;
+  height:36px;
+  border-radius:7px;
+  background:transparent;
+}
+#technical-skills .skill-logo img {
+  display:block;
+  width:30px;
+  height:30px;
+  object-fit:contain;
+  background:transparent;
+  opacity:.96;
+}
+/* A compact translucent neutral backing for dark artwork. No hue or color filters. */
+#technical-skills .skill-logo-contrast,
+#technical-skills .skill-logo-contrast-on-load.original-logo-loaded {
+  background:rgba(235,242,247,.48);
+  padding:3px;
+}
+#technical-skills .skill-logo-contrast img,
+#technical-skills .skill-logo-contrast-on-load.original-logo-loaded img {width:28px;height:28px}
+@media(max-width:800px) {
+  #technical-skills .skills-grid {grid-template-columns:1fr;gap:14px}
+}
+@media(max-width:440px) {
+  #technical-skills .skills-card {padding:17px}
+  #technical-skills .skills-list {column-gap:9px;row-gap:10px}
+  #technical-skills .skill-item {font-size:.88rem;gap:8px}
+  #technical-skills .skill-logo {flex-basis:30px;width:30px;height:30px}
+  #technical-skills .skill-logo img {width:25px;height:25px}
+}
+@media(min-width:721px) and (max-width:1020px){.nav-links{gap:12px}}
